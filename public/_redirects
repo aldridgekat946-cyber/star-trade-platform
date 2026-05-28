@@ -1,0 +1,8 @@
+# Netlify 路由规则（SPA + API 代理）
+# Vite 构建时会将此文件复制到 dist/ 目录
+
+# API 请求转发到 Netlify Functions
+/api/*  /.netlify/functions/:splat  200
+
+# 所有其他请求交给 React Router (SPA)
+/*      /index.html                 200
